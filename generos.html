@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <link rel="icon" type="image/png" href="microphone.png">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Musical Style - Gêneros</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .text-center {
+            text-align: center;
+        }
+        .img-container {
+            text-align: center;
+            margin: 20px 0;
+        }
+        .img-pequena {
+            width: 100%;
+            max-width: 450px;
+            height: auto;
+            border-radius: 8px;
+            object-fit: cover;
+        }
+        .rank-container {
+            margin-top: 40px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            align-items: stretch; /* Deixa os dois blocos com o mesmo tamanho */
+        }
+        .rank-box {
+            background-color: #1e1e1e;
+            padding: 20px;
+            border-radius: 8px;
+            color: #ffffff;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between; /* Equilibra os espaços internos */
+        }
+        .rank-box h3 {
+            color: #1db954;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #1db954;
+            padding-bottom: 5px;
+        }
+        .rank-item {
+            margin-bottom: 20px;
+            padding-left: 10px;
+            border-left: 3px solid #1db954;
+            flex-grow: 1; /* Alinha o topo de cada item proporcionalmente */
+        }
+        .rank-item:last-child {
+            margin-bottom: 0;
+        }
+        .rank-item span {
+            font-weight: bold;
+            display: block;
+            color: #1db954;
+            font-size: 1.1rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Musical Style</h1>
+        <h4>Gêneros Musicais</h4>
+    </header>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="generos.html">Gêneros Musicais</a>
+        <a href="instrumentos.html">Instrumentos</a>
+        <a href="festivais.html">Festivais</a>
+        <a href="contato.html">Contato</a>
+    </nav>
+    <main>
+        <h2 class="text-center">Rítmica Global: As Batidas que Unem o Mundo</h2>
+        
+        <div class="img-container">
+            <img class="img-pequena" src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=600" alt="Gêneros Musicais">
+        </div>
+
+        <p class="text-center" style="margin-top: 15px;">
+            Os gêneros musicais são mais do que simples rótulos; são movimentos vivos que moldam gerações, desafiam o sistema e traduzem a identidade de povos inteiros. Da explosão urbana às raízes mais tradicionais, cada ritmo carrega a batida do coração do mundo.
+        </p>
+
+        <div class="rank-container">
+            
+            <div class="rank-box">
+                <h3>🏆 Top 5 Mais Ouvidos Globalmente</h3>
+                
+                <div class="rank-item">
+                    <span>1. Pop</span>
+                    <p>O fenômeno de massas que dita as tendências visuais, comportamentais e comerciais de toda a indústria.</p>
+                </div>
+                
+                <div class="rank-item">
+                    <span>2. Hip-Hop / Rap</span>
+                    <p>A voz das ruas que se transformou na maior força cultural, poética e rítmica da atualidade.</p>
+                </div>
+                
+                <div class="rank-item">
+                    <span>3. Rock</span>
+                    <p>Uma atitude atemporal marcada por guitarras potentes, energia visceral e hinos que atravessam décadas.</p>
+                </div>
+
+                <div class="rank-item">
+                    <span>4. Música Eletrônica (EDM)</span>
+                    <p>O som das pistas mundiais, unindo tecnologia de sintetizadores modernos com batidas hipnóticas.</p>
+                </div>
+
+                <div class="rank-item">
+                    <span>5. Reggaeton / Música Latina</span>
+                    <p>O ritmo envolvente e percussivo que quebrou barreiras de idioma e domina as paradas de sucesso.</p>
+                </div>
+            </div>
+
+            <div class="rank-box">
+                <h3>🔍 Top 5 Cultuados e Alternativos</h3>
+                
+                <div class="rank-item">
+                    <span>1. Jazz</span>
+                    <p>A expressão máxima da improvisação, sofisticação harmônica e da liberdade musical nascida no século passado.</p>
+                </div>
+                
+                <div class="rank-item">
+                    <span>2. Heavy Metal</span>
+                    <p>Comunidade extremamente leal movida a arranjos complexos, velocidade, peso extremo e técnica vocal.</p>
+                </div>
+                
+                <div class="rank-item">
+                    <span>3. Synthwave / Lo-Fi</span>
+                    <p>Vertentes modernas focadas em nostalgia, estética retrô dos anos 80 ou em atmosferas calmas e relaxantes.</p>
+                </div>
+
+                <div class="rank-item">
+                    <span>4. Música Clássica</span>
+                    <p>O pilar técnico da teoria musical, focado na complexidade de orquestras e na profundidade acústica antiga.</p>
+                </div>
+
+                <div class="rank-item">
+                    <span>5. MPB (Música Popular Brasileira)</span>
+                    <p>Uma rica mistura de bossa nova, samba e poesia lírica reconhecida mundialmente pela sua genialidade harmônica.</p>
+                </div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+  <p>&copy; 2026 Musical Style - Trabalho Acadêmico AOP2. Todos os direitos reservados.</p>    </footer>
+</body>
+</html>

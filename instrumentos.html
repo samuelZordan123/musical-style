@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <link rel="icon" type="image/png" href="microphone.png">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Musical Style - Instrumentos</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .text-center {
+            text-align: center;
+        }
+        .img-container {
+            text-align: center;
+            margin: 20px 0;
+        }
+        .img-pequena {
+            width: 100%;
+            max-width: 450px;
+            height: auto;
+            border-radius: 8px;
+            object-fit: cover;
+        }
+        .rank-container {
+            margin-top: 40px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            align-items: stretch; /* Garante que as duas caixas grandes tenham a mesma altura */
+        }
+        .rank-box {
+            background-color: #1e1e1e;
+            padding: 20px;
+            border-radius: 8px;
+            color: #ffffff;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between; /* Distribui os itens igualmente de cima a baixo */
+        }
+        .rank-box h3 {
+            color: #1db954;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #1db954;
+            padding-bottom: 5px;
+        }
+        .rank-item {
+            margin-bottom: 20px;
+            padding-left: 10px;
+            border-left: 3px solid #1db954;
+            flex-grow: 1; /* Força cada item a ocupar o mesmo espaço proporcional */
+        }
+        .rank-item:last-child {
+            margin-bottom: 0; /* Remove a margem do último item para alinhar o fundo */
+        }
+        .rank-item span {
+            font-weight: bold;
+            display: block;
+            color: #1db954;
+            font-size: 1.1rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Musical Style</h1>
+        <h4>Instrumentos Musicais</h4>
+    </header>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="generos.html">Gêneros Musicais</a>
+        <a href="instrumentos.html">Instrumentos</a>
+        <a href="festivais.html">Festivais</a>
+        <a href="contato.html">Contato</a>
+    </nav>
+    <main>
+        <h2 class="text-center">A Alma por Trás das Notas</h2>
+        
+        <div class="img-container">
+            <img class="img-pequena" src="https://images.unsplash.com/photo-1510915361894-db8b60106cb1?w=600" alt="Instrumentos Musicais">
+        </div>
+
+        <p class="text-center" style="margin-top: 15px;">Mais do que madeira, metal e cordas, os instrumentos são extensões da própria alma humana. Eles cruzam eras, rompem fronteiras e dão voz aos sentimentos mais profundos. Cada acorde esconde um segredo ancestral; cada nota é um pedaço da nossa história.</p>
+
+        <div class="rank-container">
+            
+            <div class="rank-box">
+                <h3>🏆 Top 5 Mais Conhecidos</h3>
+                
+                <div class="rank-item">
+                    <span>1. Violão / Guitarra</span>
+                    <p>O pilar de quase todos os estilos modernos ao redor do globo.</p>
+                </div>
+                
+                <div class="rank-item">
+                    <span>2. Piano / Teclado</span>
+                    <p>Clássico, versátil e base fundamental na criação e produção musical.</p>
+                </div>
+                
+                <div class="rank-item">
+                    <span>3. Bateria</span>
+                    <p>O coração do ritmo, responsável pela pulsação e dinâmica de uma banda.</p>
+                </div>
+
+                <div class="rank-item">
+                    <span>4. Contrabaixo</span>
+                    <p>A cozinha musical que une a marcação do ritmo ao peso das notas graves.</p>
+                </div>
+
+                <div class="rank-item">
+                    <span>5. Flauta Doce</span>
+                    <p>Popular mundialmente e amplamente utilizada na introdução ao ensino musical.</p>
+                </div>
+            </div>
+
+            <div class="rank-box">
+                <h3>🔍 Top 5 Menos Conhecidos</h3>
+                
+                <div class="rank-item">
+                    <span>1. Theremin</span>
+                    <p>Instrumento eletrônico único, controlado totalmente sem qualquer contato físico.</p>
+                </div>
+                
+                <div class="rank-item">
+                    <span>2. Hurdy-Gurdy</span>
+                    <p>Espécie de sanfona de manivela medieval com som contínuo que lembra um violino.</p>
+                </div>
+                
+                <div class="rank-item">
+                    <span>3. Hang Drum</span>
+                    <p>Disco de metal inventado na Suíça com propriedades sonoras extremamente relaxantes.</p>
+                </div>
+
+                <div class="rank-item">
+                    <span>4. Harpa Laser</span>
+                    <p>Feixes de luz que acionam sintetizadores e emitem sons futuristas ao serem interrompidos.</p>
+                </div>
+
+                <div class="rank-item">
+                    <span>5. Didgeridoo</span>
+                    <p>Instrumento de sopro ancestral utilizado há milênios pelos aborígenes australianos.</p>
+                </div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+  <p>&copy; 2026 Musical Style - Trabalho Acadêmico AOP2. Todos os direitos reservados.</p>    
+</footer>
+</body>
+</html>
